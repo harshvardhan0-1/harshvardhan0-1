@@ -43,11 +43,11 @@
 ### 📊 GitHub Stats & Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harshvardhan0-1&show_icons=true&theme=tokyonight&hide_border=true" alt="Harshvardhan's GitHub Stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=harshvardhan0-1&theme=tokyonight&hide_border=true" alt="Harshvardhan's GitHub Streak" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshvardhan0-1&theme=tokyonight" alt="Harshvardhan's GitHub Stats" />
 </div>
 
 <div align="center">
   <br />
-  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshvardhan0-1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshvardhan0-1&theme=tokyonight" alt="Top Languages" />
 </div>
