@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Heyy, I'm Harshvardhan</h1>
+  <h1>Heyy, I'm Harshvardhan Chavan</h1>
   <p><strong>BTech CSE (AI & ML) Student • Building ML/DL Systems & Full-Stack Web Apps</strong></p>
 </div>
 
